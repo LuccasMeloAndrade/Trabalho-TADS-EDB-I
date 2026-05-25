@@ -19,8 +19,8 @@ public:
     void insert(int pos, int value);
     void remove(int pos);
 
-    void find(int value);
-    void size();
+    int find(int value);
+    int size();
 
     void print();
 };
